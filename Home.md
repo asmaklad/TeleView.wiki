@@ -13,12 +13,12 @@ Welcome to the TeleView wiki!
 * Web Portal :
 	* to configure the control options and WiFi AP.
     * configure Telegram-BOT-Token, AdminID of the BOT
-* Web Server for /capture.jpg to make photo available through web. (configurable through Telegram menue)
+* Web Server for /capture.jpg to make photo available through web. (configurable through Telegram menu)
 * The Device-Name (configurable) decides the hostname of the device on LAN/WiFi
 * Time Lapse feature every X min, chose 0 to disable Time-Lapse.
-* A deep sleep mode is possible with time-lapse and PIR motiion detection for battery operated scenarios.
-* Usual case , only the admin will be notified of the eventd "Alive", "motion detection" and "time-lapse" , but you can also enable alerting of the userId.
+* A deep sleep mode is possible with time-lapse and PIR motion detection.
+* Usual case , only the admin will be notified of the event "Alive", "motion detection" and "time-lapse" , but you can also enable alerting of the userId or you can also incorporate this bot in a group.
 * Supports multiple Admins and multiple Users through Telegram Groups (explained further below).
-* OTA Features (In progress)
-* Send Email With Photos
-* Supports OV2640 & OV3660 resolutions
+* OTA Features (In progress). 
+* Send photo by email feature.
+* tested with OV2640 & OV3660 resolutions.
